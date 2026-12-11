@@ -760,9 +760,9 @@ class Space:
             n_out=len(self.dimtype_to_names.get(DimType.out, ())),
         )
 
-        for dim_type, names in self.dimtype_to_names.items():
+        for dtp, names in self.dimtype_to_names.items():
             for i, name in enumerate(names):
-                result = result.set_dim_name(dim_type.as_isl(), i, name)
+                result = result.set_dim_name(dtp.as_isl(), i, name)
 
         return result
 
@@ -778,9 +778,9 @@ class Space:
             dim=len(self.dimtype_to_names.get(DimType.out, ())),
         )
 
-        for dim_type, names in self.dimtype_to_names.items():
+        for dtp, names in self.dimtype_to_names.items():
             for i, name in enumerate(names):
-                result = result.set_dim_name(dim_type.as_isl(), i, name)
+                result = result.set_dim_name(dtp.as_isl(), i, name)
 
         return result
 
